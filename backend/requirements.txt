@@ -1,0 +1,7 @@
+# 阶段1依赖
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python
+# 阶段2新增：YOLOv8（依赖会自动带 CPU 版 torch）
+ultralytics
